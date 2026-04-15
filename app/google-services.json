@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145411065612",
+    "project_id": "health-ad952",
+    "storage_bucket": "health-ad952.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145411065612:android:2eeef13797a84295852b29",
+        "android_client_info": {
+          "package_name": "com.example.studyhealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYcx_IshCJAHMciu-jfc9M1Iy5tLpbr1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
